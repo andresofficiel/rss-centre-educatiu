@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+   <title>Noticias del centro educativo</title>
+   <link>https://elpais.com/</link>
+   <description>Últimas noticias seleccionadas para el ejercicio de RSS</description>
+   <atom:link href="https://example.com/centre_educatiu.xml" rel="self" type="application/rss+xml"/>
+
+   <item>
+     <title>Ayuso remodela el grupo del PP en la Asamblea tras la traición de ‘los pocholos’</title>
+     <description>La presidenta incluye a personas de absoluta confianza en la dirección y le da más peso al actual portavoz, Carlos Díaz-Pache</description>
+     <link>https://elpais.com/espana/madrid/2026-02-23/ayuso-remodela-el-grupo-del-pp-en-la-asamblea-tras-la-traicion-de-los-pocholos.html</link>
+     <guid isPermaLink="true">https://elpais.com/espana/madrid/2026-02-23/ayuso-remodela-el-grupo-del-pp-en-la-asamblea-tras-la-traicion-de-los-pocholos.html</guid>
+     <pubDate>Mon, 23 Feb 2026 12:00:00 +0000</pubDate>
+   </item>
+
+   <item>
+     <title>PlayStation 5 Pro experimenta una caída de precio: ahora duele un poco menos al bolsillo</title>
+     <description>¿Merece la pena?</description>
+     <link>https://es.ign.com/compras/226813/news/playstation-5-pro-experimenta-una-caida-de-precio-ahora-duele-un-poco-menos-al-bolsillo</link>
+     <guid isPermaLink="true">https://es.ign.com/compras/226813/news/playstation-5-pro-experimenta-una-caida-de-precio-ahora-duele-un-poco-menos-al-bolsillo</guid>
+     <pubDate>Sat, 22 Feb 2026 12:00:00 +0000</pubDate>
+   </item>
+
+ </channel>
+</rss>
