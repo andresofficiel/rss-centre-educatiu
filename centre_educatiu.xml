@@ -4,7 +4,7 @@
    <title>Noticias del centro educativo</title>
    <link>https://elpais.com/</link>
    <description>Últimas noticias seleccionadas para el ejercicio de RSS</description>
-   <atom:link href="https://example.com/centre_educatiu.xml" rel="self" type="application/rss+xml"/>
+<atom:link href="https://andresofficiel.github.io/rss-centre-educatiu/centre_educatiu.xml" rel="self" type="application/rss+xml"/>
 
    <item>
      <title>Ayuso remodela el grupo del PP en la Asamblea tras la traición de ‘los pocholos’</title>
